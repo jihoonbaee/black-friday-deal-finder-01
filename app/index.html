@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Friday Finds — 18 real Black Friday deals, each price checked 28 November 2026 at its store, with an honest new-low or strong-price verdict.">
+<title>Friday Finds — Black Friday Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="finder.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <span class="brand-mark">FF</span>
+    <h1 class="site-title">Friday Finds</h1>
+    <p class="site-tagline">Real Black Friday and Cyber Monday deals, each price read at the store or in a deals source that names the store — with an honest verdict on whether it is really a deal.</p>
+    <p class="stats-line" id="stats-line"></p>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <input type="search" id="search" placeholder="Search deals — try “OLED” or “headphones”" aria-label="Search deals">
+    <label for="category">Category</label>
+    <select id="category" aria-label="Filter by category"></select>
+    <label for="store">Store</label>
+    <select id="store" aria-label="Filter by store"></select>
+    <label for="min-discount">Discount</label>
+    <select id="min-discount" aria-label="Filter by minimum discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <label for="sort">Sort</label>
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Best discount first</option>
+      <option value="savings">Biggest saving first</option>
+      <option value="price-asc">Lowest price first</option>
+      <option value="price-desc">Highest price first</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </div>
+</div>
+
+<p class="result-count" id="result-count"></p>
+
+<main class="deal-grid" id="deal-grid"></main>
+
+<section class="compare-section" aria-labelledby="compare-heading">
+  <h2 id="compare-heading">Same product, more than one store</h2>
+  <p class="compare-intro">A few products were checked at several stores. The cheapest price is marked — the rest are shown so you can judge for yourself.</p>
+  <div id="compare-list"></div>
+</section>
+
+<section class="method-section" aria-labelledby="method-heading">
+  <h2 id="method-heading">How these deals were checked</h2>
+  <p>Every price on this board was read on 28 November 2026, on the store's own page or in a deals source that names the store. Each card names its source; where the source itself recorded an earlier reading date, that date is part of the source line.</p>
+  <ul>
+    <li><strong>NEW LOW</strong> — the lowest price ever recorded for that listing.</li>
+    <li><strong>STRONG PRICE</strong> — a genuinely good price that is not a record low; the card says what it is measured against.</li>
+    <li>Discounts are computed from the two prices shown, so they always add up.</li>
+    <li>Prices move fast on Black Friday weekend — the store's page at checkout is the final word.</li>
+  </ul>
+</section>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    Friday Finds — a deal board built for Black Friday 2026. All 18 deals checked 28 November 2026. Store links open the product at its store.
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,422 @@
+/* Friday Finds — the board's look.
+   Deep navy header, warm paper background, amber sale tags. One column on a
+   phone, two on a small tablet, three on a desktop. No web fonts, no images:
+   everything is plain CSS so the first load stays small. */
+
+:root {
+  --ink: #14202e;
+  --ink-soft: #2a3a4d;
+  --paper: #f6f3ec;
+  --card: #ffffff;
+  --line: #ddd6c7;
+  --muted: #5b6672;
+  --amber: #e8a100;
+  --amber-dark: #9a6c00;
+  --green: #0b7a45;
+  --blue: #1d4ed8;
+  --red-note: #8a2b1d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.45;
+}
+
+.site-header {
+  background: var(--ink);
+  color: #fff;
+  padding: 22px 20px 18px;
+}
+
+.site-header-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.brand-mark {
+  display: inline-block;
+  background: var(--amber);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 1px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.site-title {
+  display: inline;
+  font-size: 30px;
+  margin: 0;
+  vertical-align: middle;
+  letter-spacing: -0.5px;
+}
+
+.site-tagline {
+  margin: 8px 0 0;
+  color: #c8d2dd;
+  font-size: 16px;
+  max-width: 720px;
+}
+
+.stats-line {
+  margin: 10px 0 0;
+  color: var(--amber);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.toolbar {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.toolbar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.toolbar input[type="search"],
+.toolbar select {
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #b9c0c9;
+  border-radius: 8px;
+  padding: 9px 11px;
+}
+
+.toolbar input[type="search"] {
+  flex: 1 1 240px;
+  min-width: 200px;
+}
+
+.toolbar select {
+  flex: 0 1 auto;
+}
+
+.toolbar label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.result-count {
+  max-width: 1180px;
+  margin: 18px auto 0;
+  padding: 0 20px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.deal-grid {
+  max-width: 1180px;
+  margin: 12px auto 0;
+  padding: 0 20px 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.deal-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(20, 32, 46, 0.08);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.signal {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  color: #fff;
+}
+
+.signal-new-low { background: var(--green); }
+.signal-strong { background: var(--blue); }
+
+.discount-badge {
+  background: var(--amber);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 8px;
+}
+
+.deal-name {
+  font-size: 19px;
+  line-height: 1.25;
+  margin: 12px 0 4px;
+}
+
+.deal-detail {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.deal-store {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.deal-category {
+  font-weight: 600;
+  color: var(--muted);
+  margin-left: 6px;
+}
+
+.deal-prices {
+  margin: 10px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.sale-price {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.usual-price {
+  font-size: 16px;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.save-amount {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.signal-note {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+
+.checked-line {
+  margin: 10px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.source-line {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.deal-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--red-note);
+  background: #fdf0ec;
+  border: 1px solid #ecc9bf;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.store-link {
+  margin-top: auto;
+  padding-top: 14px;
+  display: block;
+  text-align: center;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.store-link:hover,
+.store-link:focus {
+  background: var(--ink-soft);
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.empty-state button {
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--ink);
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.compare-section,
+.method-section {
+  max-width: 1180px;
+  margin: 26px auto 0;
+  padding: 0 20px;
+}
+
+.compare-section h2,
+.method-section h2 {
+  font-size: 22px;
+  margin: 0 0 6px;
+}
+
+.compare-intro,
+.method-section p {
+  color: var(--muted);
+  margin: 0 0 14px;
+  max-width: 760px;
+}
+
+.compare-block {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.compare-block h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.compare-table th,
+.compare-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.compare-table th {
+  color: var(--muted);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.compare-price {
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.compare-where {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cheapest-tag {
+  background: var(--green);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.compare-note {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.method-section {
+  margin-bottom: 34px;
+}
+
+.method-section ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--ink-soft);
+  max-width: 760px;
+}
+
+.method-section li {
+  margin-bottom: 6px;
+}
+
+.site-footer {
+  background: var(--ink);
+  color: #c8d2dd;
+  padding: 18px 20px;
+  font-size: 14px;
+}
+
+.site-footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .deal-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .site-title { font-size: 24px; }
+  .site-tagline { font-size: 15px; }
+  .deal-grid { grid-template-columns: 1fr; }
+  .toolbar-inner { flex-direction: column; align-items: stretch; }
+  .toolbar input[type="search"] { flex-basis: auto; }
+  .toolbar select { width: 100%; }
+  .sale-price { font-size: 24px; }
+  .compare-table { font-size: 14px; }
+}
